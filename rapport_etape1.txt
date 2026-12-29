@@ -1,0 +1,45 @@
+1. VOLUME
+Nombre de lignes : 5040
+Abonnés distincts : 5000
+Lignes en double : 40
+
+2. RÉSILIATION
+Taux de résiliation : 24.1%
+
+3. OFFRES
+Pass Jour : 1265 abonnés, 29.6%
+Pass Semaine : 1288 abonnés, 28.5%
+Illimix Mois : 931 abonnés, 29.9%
+Forfait Essentiel : 658 abonnés, 12.3%
+Forfait Confort : 634 abonnés, 12.9%
+Forfait Pro : 224 abonnés, 10.7%
+Total prépayé : 29.3%
+Total forfait : 12.3%
+
+4. RÉGIONS
+'' : 73
+'Boke' : 24
+'Boké' : 388
+'CONAKRY' : 25
+'Conakri' : 21
+'Conakry' : 1945
+'Conakry ' : 22
+'Faranah' : 211
+'Kankan' : 470
+'Kindia' : 514
+'Labe' : 16
+'Labé' : 368
+'Mamou' : 310
+'N'Zérékoré' : 13
+'Nzerekore' : 16
+'Nzérékoré' : 526
+'conakry' : 36
+'kankan' : 22
+
+5. ÂGE
+Âges manquants : 249
+Âges aberrants : 20
+Âge moyen : 33.9 ans
+
+6. REVENU D'ABONNEMENT
+Prix mensuel moyen (actifs) : 57665 GNF
